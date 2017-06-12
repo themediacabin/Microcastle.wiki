@@ -10,7 +10,14 @@ you also need
 
 import it in your project
 
-`import Microcastle from 'microcastle';`
+```
+import React, { Component } from 'react';
+import { createStore, combineReducers, compose, applyMiddleware } from 'redux';
+import { Provider } from 'react-redux';
+import I from 'immutable';
+import Microcastle from 'microcastle';
+import thunk from 'redux-thunk';
+```
 
 connect the editor and the database to your reducers
 
